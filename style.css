@@ -7,21 +7,14 @@
 
 body {
     font-family: Arial, sans-serif;
-    background-color: #0f172a;
-    color: white;
+    background-color: #ffffff;
+    color: #222222;
     line-height: 1.6;
-}
-button {
-    background-color: #e89bc0;
-    color: #0f172a;
-    padding: 12px 24px;
-    border-radius: 6px;
-    border: none;
-    cursor: pointer;
 }
 
 header {
-    background-color: #1e293b;
+    background-color: #222222;
+    color: white;
     padding: 20px 8%;
 }
 
@@ -31,8 +24,8 @@ nav {
     align-items: center;
 }
 
-nav h2 {
-    color: #38bdf8;
+nav h2, section h2 {
+    color: #b59b7a;
 }
 
 nav ul {
@@ -41,13 +34,17 @@ nav ul {
     gap: 25px;
 }
 
-nav ul li a {
+nav a {
     color: white;
     text-decoration: none;
 }
 
+nav a:hover {
+    color: #d6c2a5;
+}
+
 #home {
-    min-height: 80vh;
+    min-height: 60vh;
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -57,11 +54,12 @@ nav ul li a {
 }
 
 #home h1 {
-    font-size: 45px;
-    color: #38bdf8;
+    color: #222222;
+    font-size: 42px;
 }
 
 #home h2 {
+    color: #b59b7a;
     margin: 10px;
 }
 
@@ -70,27 +68,28 @@ nav ul li a {
     margin: 15px;
 }
 
-#home a {
-    background-color: #38bdf8;
-    color: #0f172a;
+button, #home a {
+    background-color: #b59b7a;
+    color: white;
     padding: 12px 24px;
-    border-radius: 6px;
+    border: none;
+    border-radius: 5px;
     text-decoration: none;
-    margin-top: 15px;
+    cursor: pointer;
 }
 
 section:not(#home) {
-    padding: 10px 10%;
+    padding: 30px 10%;
     text-align: center;
 }
 
 section h2 {
-    color: #38bdf8;
-    margin-bottom: 50px;
+    margin-bottom: 20px;
 }
 
 footer {
-    background-color: #1e293b;
+    background-color: #222222;
+    color: white;
     text-align: center;
     padding: 20px;
 }
@@ -104,10 +103,10 @@ footer {
     nav ul {
         flex-wrap: wrap;
         justify-content: center;
-        gap: 2px;
+        gap: 12px;
     }
 
     #home h1 {
-        font-size: 40px;
+        font-size: 32px;
     }
 }
